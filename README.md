@@ -83,3 +83,67 @@
 * Data exfiltration
 * Persistence mechanisms
   #The available information shows that this is an opportunity for attackers to gather information, not proof of an active cyberattack.
+# 9. Threat Intelligence Assessment
+-The assessment identified limited publicly available organizational information in the form of exposed employee email addresses.
+-Within the context of the MITRE ATT&CK framework, this information aligns with adversary reconnaissance activities involving the collection of victim identity information (T1589).
+-No evidence was provided indicating:
+
+* Active exploitation
+* Malware activity
+* Credential compromise
+* Unauthorized access
+* Command-and-control infrastructure
+* Threat actor attribution
+* Data exfiltration
+* Persistence mechanisms
+  -Consequently, the available intelligence supports the conclusion that the observed exposure represents a reconnaissance opportunity rather than evidence of an active cyberattack.
+
+# 10. Risk Analysis
+## Identified Risk
+-The primary risk identified during this assessment is the public availability of employee email addresses.
+### Potential Security Implications
+-Publicly available employee email addresses may increase organizational exposure to:
+
+* Phishing attempts
+* Spear-phishing campaigns
+* Social engineering attacks
+
+-These represent potential risks based on the nature of the exposed information and should not be interpreted as confirmed incidents.
+### Overall Risk Assessment
+-Based solely on the information provided, the available evidence supports an assessment of **Moderate Risk**.
+
+-This assessment reflects the existence of publicly available employee identity information and does not imply that organizational systems have been compromised.
+# 11. Recommendations
+-Based on the findings documented during this assessment, the following security improvements are recommended:
+
+* Enable Multi-Factor Authentication (MFA) for organizational accounts.
+* Deploy a Web Application Firewall (WAF) to enhance protection of internet-facing applications.
+* Reduce unnecessary public disclosure of organizational and employee information.
+* Provide regular phishing and social engineering awareness training for staff.
+* Restrict administrative access using secure remote-access methods such as Virtual Private Networks (VPNs).
+* Conduct periodic monitoring of publicly available information to identify changes in the organization's external exposure.
+
+-These recommendations are consistent with reducing the organization's external attack surface and strengthening resilience against reconnaissance-driven attacks.
+# 12. Assessment Limitations
+-This assessment is limited to the information contained within the provided documentation.
+
+-The report does **not** include:
+
+* WHOIS results
+* Shodan findings
+* theHarvester output
+* Google Dork results
+* Maltego relationship graphs
+* Wayback Machine findings
+* HTTrack analysis
+* Have I Been Pwned results
+* Screenshots or supporting evidence beyond the documented finding
+
+-Accordingly, no conclusions have been drawn regarding these areas.
+
+# 13. Conclusion
+
+-This assessment evaluated the publicly observable exposure of NIIT Port Harcourt using passive Open-Source Intelligence techniques.
+-The documented evidence identifies publicly exposed employee email addresses as the primary intelligence finding. While this information may assist adversaries during reconnaissance and support phishing or social engineering campaigns, the assessment found no evidence of system compromise, malicious activity, or unauthorized access.
+-Based solely on the information provided, the organization demonstrates a measurable level of external information exposure that warrants continued monitoring and implementation of appropriate security controls. Additional technical evidence would be required to support any broader conclusions regarding infrastructure exposure, threat activity, or organizational compromise.
+
